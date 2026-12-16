@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Olaf 👋
 
-<!--
-**OlafBrynda/OlafBrynda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the **Faculty of Cybernetics, Military University of Technology (WAT)** in Warsaw (started in 2025).
 
-Here are some ideas to get you started:
+### About me
+- 🎓 Studying Computer Science (scored **94%** on the Computer Science Matura exam)
+- 💻 Focused on **Python backend development** and relational databases
+- 🛠️ Currently building my first projects with **Python** and **PostgreSQL**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, SQL |
+| **Databases** | PostgreSQL |
+| **Tools** | Git, GitHub |
+
+### Contact
+- LinkedIn: [Olaf Brynda](https://www.linkedin.com/in/olaf-brynda/)
+- Email: olafbrynda@gmail.com
