@@ -1,4 +1,4 @@
-# Hi, I'm Olaf 👋
+# Hi, I'm Olaf
 
 Computer Science student at the **Faculty of Cybernetics, Military University of Technology (WAT)** in Warsaw (started in 2025).
 
